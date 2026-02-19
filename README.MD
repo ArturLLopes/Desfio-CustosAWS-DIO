@@ -1,5 +1,10 @@
 # 🚀 Desafio DIO + Accenture | Implementação de Serviços AWS
-
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws" />
+  <img src="https://img.shields.io/badge/Bootcamp-DIO-blue" />
+  <img src="https://img.shields.io/badge/Partner-Accenture-purple" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 ## 📌 Sobre o Projeto
 
 Este projeto foi desenvolvido como parte de um **desafio prático oferecido pela DIO (Digital Innovation One)** em um **Bootcamp em parceria com a Accenture**.
